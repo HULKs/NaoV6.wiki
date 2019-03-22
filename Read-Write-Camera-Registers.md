@@ -10,6 +10,9 @@ The following article shows how to read and write the camera registers of the [[
 ## Reading Registers
 
 ```c++
+  #include <linux/uvcvideo.h>
+  #include <sys/ioctl.h>
+
   // 0x503D is responsible for digitalEffects and default to 255
   const std::uint16_t addr = 0x5001
 
@@ -55,6 +58,9 @@ The following article shows how to read and write the camera registers of the [[
 ## Writing Registers
 
 ```c++
+  #include <linux/uvcvideo.h>
+  #include <sys/ioctl.h>
+
   // 0x503D is the register that is responsible for configuring the camera's test pattern. 
   // It defaults to 0.
   const std::uint16_t addr = 0x503D
