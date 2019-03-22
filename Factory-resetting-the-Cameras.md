@@ -1,4 +1,4 @@
-As [@NaoDevils](https://github.com/NaoDevils) found that by calling the script following script the cameras both get reset to their factory (SoftBank) defaults. 
+[@NaoDevils](https://github.com/NaoDevils) found that by calling the following script the cameras both get reset to their factory (SoftBank) defaults. 
 
 ```
 /usr/libexec/reset-cameras.sh toggle
