@@ -2,7 +2,7 @@ The following article shows how to read and write the camera registers of the [[
 
 ## Remarks
 
-- [@HULKs](github.com/HULKs) found that reading/writing registers is **not** reliable at all while the camera has not started capturing images yet (`VIDIOC_STREAMON`).
+- [@HULKs](https://github.com/HULKs) found that reading/writing registers is **not** reliable at all while the camera has not started capturing images yet (`VIDIOC_STREAMON`).
   - Note that one needs to wait some time (we wait 100ms) after `VIDIOC_STREAMON` and before reading/writing the first register.
 - Both read- and writeRegister actions seem to only use 8 bit unsigned integers as register values. They are only using 16 bit as data types for some reason.
 - The code shown below is tested but not completely evaluated. Feel free to improve :)
